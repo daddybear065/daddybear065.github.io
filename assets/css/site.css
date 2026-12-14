@@ -150,3 +150,14 @@ img{max-width:100%;display:block}
   .band{padding:28px}
   .about .avatar{flex-basis:140px;height:140px;font-size:56px}
 }
+
+/* about page */
+.about-page{align-items:flex-start}
+.about-lead{font-family:var(--serif);font-weight:700;font-size:22px!important;line-height:1.7!important;color:var(--ink)!important;margin-bottom:28px!important}
+.roles{margin:0 0 32px;display:flex;flex-direction:column;gap:18px}
+.roles div{display:flex;gap:18px;align-items:baseline;border-top:1px solid var(--line);padding-top:18px}
+.roles dt{flex:0 0 72px;font-family:var(--serif);font-weight:700;font-size:18px;color:var(--link)}
+.roles dd{margin:0;font-size:17px;line-height:1.9;color:#3E4246}
+.about-sub{font-size:22px!important;margin:0 0 10px!important}
+.about-end{font-family:var(--serif);font-size:18px!important;color:var(--ink)!important;margin:24px 0 28px!important}
+@media (max-width:560px){.roles div{flex-direction:column;gap:4px}}

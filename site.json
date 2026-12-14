@@ -1,7 +1,7 @@
 {
   "title": "熊老爹の出沒週記",
   "tagline": "每週一篇，記錄熊老爹出沒的地方。",
-  "description": "熊老爹的生活週記：重機騎乘、出遊、電影心得、環境志工、攝影與影片，每週一更。",
+  "description": "熊老爹的生活週記：騎乘、出遊、電影與山林志工，一位半百上班族的慢活觀察，每週一更。",
   "base_url": "https://daddybear065.github.io",
   "author": "熊老爹",
   "email": "daddybear065@gmail.com",
@@ -9,11 +9,41 @@
   "youtube": "",
   "instagram": "",
   "topics": [
-    {"slug": "riding", "name": "重機圓夢", "mark": "騎", "line": "馳騁公路，追尋自由的風。路線、里程與沿途風景。"},
-    {"slug": "travel", "name": "出遊", "mark": "遊", "line": "週末小旅行與長途出走，景點、交通與實用資訊。"},
-    {"slug": "movie", "name": "電影", "mark": "影", "line": "看完想說的話，不劇透的心得與推薦。"},
-    {"slug": "volunteer", "name": "環境志工", "mark": "志", "line": "用心探索自然，讓心靈純粹。步道與淨山紀錄。"},
-    {"slug": "photo", "name": "攝影作品", "mark": "攝", "line": "光影之間，捕捉時光的故事。"},
-    {"slug": "video", "name": "影片製作", "mark": "剪", "line": "用畫面與聲音，紀錄人生片段。"}
+    {
+      "slug": "riding",
+      "name": "重機圓夢",
+      "mark": "騎",
+      "line": "馳騁公路，追尋自由的風。路線、里程與沿途風景。"
+    },
+    {
+      "slug": "travel",
+      "name": "出遊",
+      "mark": "遊",
+      "line": "週末小旅行與長途出走，景點、交通與實用資訊。"
+    },
+    {
+      "slug": "movie",
+      "name": "電影",
+      "mark": "影",
+      "line": "看完想說的話，不劇透的心得與推薦。"
+    },
+    {
+      "slug": "volunteer",
+      "name": "環境志工",
+      "mark": "志",
+      "line": "用心探索自然，讓心靈純粹。步道與淨山紀錄。"
+    },
+    {
+      "slug": "photo",
+      "name": "攝影作品",
+      "mark": "攝",
+      "line": "光影之間，捕捉時光的故事。"
+    },
+    {
+      "slug": "video",
+      "name": "影片製作",
+      "mark": "剪",
+      "line": "用畫面與聲音，紀錄人生片段。"
+    }
   ]
 }
