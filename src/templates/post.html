@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block main %}
+<article class="post">
+<nav class="crumb" aria-label="導覽路徑"><a href="/">首頁</a> ／ <a href="/weekly/">週記</a> ／ {{ p.week_label }}</nav>
+<div class="meta">
+<span class="badge">{{ p.year }} · {{ p.week_label }}</span>
+<a class="chip" href="/topics/{{ p.topic.slug }}/" style="background:#fff;border:1px solid #E4DFD4">{{ p.topic.name }}</a>
+<span style="color:#5C6166">{{ p.date_label }}</span>
+</div>
+<h1>{{ p.title }}</h1>
+{% if p.summary %}<p class="intro">{{ p.summary }}</p>{% endif %}
+{% if p.cover_url %}<div class="cover"><img src="{{ p.cover_url }}" alt="{{ p.title }}"></div>{% endif %}
+{% if p.info %}
+<aside class="info"><b>{{ p.info_title }}</b>
+<dl>{% for k, v in p.info %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>
+</aside>
+{% endif %}
+<div class="post-body">
+{{ p.html | safe }}
+</div>
+{% if p.youtube %}<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{{ p.youtube }}" title="{{ p.title }} 影片" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>{% endif %}
+{% if p.tags %}<div class="tags">{% for t in p.tags %}<span>#{{ t }}</span>{% endfor %}</div>{% endif %}
+</article>
+<nav class="pager" aria-label="上下篇">
+{% if prev %}<a href="{{ prev.url }}"><small>← 上一篇・{{ prev.week_label }}</small><strong>{{ prev.title }}</strong></a>{% endif %}
+{% if next %}<a class="next" href="{{ next.url }}"><small>下一篇・{{ next.week_label }} →</small><strong>{{ next.title }}</strong></a>
+{% else %}<a class="next" href="/weekly/"><small>回週記總覽 →</small><strong>全部週記</strong></a>{% endif %}
+</nav>
+{% endblock %}

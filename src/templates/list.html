@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% from "_card.html" import card %}
+{% block main %}
+<section class="page-head">
+<div class="wrap">
+<div class="crumb"><a href="/">首頁</a> ／ {{ heading }}</div>
+<h1>{{ heading }}</h1>
+{% if intro %}<p>{{ intro }}</p>{% endif %}
+</div>
+</section>
+<section class="section">
+<div class="wrap">
+{% if groups %}
+{% for g in groups %}
+<h2 class="year">{{ g.year }}</h2>
+<div class="cards three">{% for p in g.posts %}{{ card(p) }}{% endfor %}</div>
+{% endfor %}
+{% else %}
+<div class="empty"><strong>這裡還沒有文章</strong>新的週記會自動出現在這裡。<br><a href="/">回首頁</a></div>
+{% endif %}
+</div>
+</section>
+{% endblock %}

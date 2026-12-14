@@ -1,0 +1,10 @@
+{% macro card(p) -%}
+<a class="card" href="{{ p.url }}">
+{% if p.cover_url %}<div class="pic"><img src="{{ p.cover_url }}" alt="" loading="lazy"></div>{% else %}<div class="pic none" aria-hidden="true">{{ p.topic.mark }}</div>{% endif %}
+<div class="body">
+<div class="meta"><span class="wk">{{ p.week_label }}</span><span class="chip">{{ p.topic.name }}</span></div>
+<h3>{{ p.title }}</h3>
+{% if p.summary %}<p>{{ p.summary }}</p>{% endif %}
+</div>
+</a>
+{%- endmacro %}

@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% from "_card.html" import card %}
+{% block main %}
+<section class="hero">
+<div class="wrap">
+<div class="hero-text">
+<span class="badge">{{ hero_badge }}</span>
+<h1>每週一篇，<br>記錄熊老爹出沒的地方。</h1>
+<p>上班族，騎重機、當志工、拍照也剪片。題目不設限：可能是一趟出遊、一部電影，或路上的一個念頭。</p>
+<div class="btns">
+{% if latest %}<a class="btn btn-main" href="{{ latest.url }}">讀本週週記</a>{% else %}<a class="btn btn-main" href="/about/">認識熊老爹</a>{% endif %}
+<a class="btn btn-ghost" href="#topics">依主題逛逛</a>
+</div>
+</div>
+<div class="hero-art">
+<div class="frame">
+{% if latest and latest.cover_url %}<img src="{{ latest.cover_url }}" alt="{{ latest.title }}">
+{% else %}<svg viewBox="0 0 400 300" role="img" aria-label="夜裡延伸到遠方的公路">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E3236"/><stop offset="1" stop-color="#1C1F22"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#sky)"/>
+<path d="M0 170 L90 120 L150 150 L230 95 L310 140 L400 110 L400 300 L0 300 Z" fill="#24282C"/>
+<path d="M170 300 L196 150 L204 150 L310 300 Z" fill="#3A3F44"/>
+<path d="M198 160 L202 160 L203 172 L197 172 Z M196 190 L204 190 L205 210 L195 210 Z M192 235 L208 235 L210 265 L190 265 Z" fill="#E3A21A"/>
+<circle cx="320" cy="60" r="14" fill="#E3A21A" opacity=".9"/>
+</svg>{% endif %}
+</div>
+{% if latest %}<a class="hero-card" href="{{ latest.url }}"><small>本週主題・{{ latest.topic.name }}</small><strong>{{ latest.title }}</strong></a>
+{% else %}<div class="hero-card"><small>第一篇週記</small><strong>即將登場，每週一更</strong></div>{% endif %}
+</div>
+</div>
+</section>
+
+<section class="section" id="latest">
+<div class="wrap">
+<div class="sec-head"><h2>最近幾週</h2>{% if posts %}<a href="/weekly/">看全部週記 →</a>{% endif %}</div>
+{% if recent %}<div class="cards three">{% for p in recent %}{{ card(p) }}{% endfor %}</div>
+{% else %}<div class="empty"><strong>週記準備中</strong>第一篇很快就會出現在這裡。</div>{% endif %}
+</div>
+</section>
+
+<section class="section" id="topics">
+<div class="wrap">
+<h2>依主題逛</h2>
+<p class="lead">每篇週記都會標上主題，從這裡找同一類的文章。</p>
+<div class="topics">
+{% for t in topics %}<a class="topic" href="/topics/{{ t.slug }}/"><span class="mk" aria-hidden="true">{{ t.mark }}</span><div><b>{{ t.name }}</b>{% if t.count %}<em>{{ t.count }} 篇</em>{% endif %}<span>{{ t.line }}</span></div></a>
+{% endfor %}
+</div>
+</div>
+</section>
+
+{% if site.youtube %}
+<section class="section">
+<div class="wrap">
+<div class="band">
+<div>
+<div class="eyebrow">影像作品</div>
+<h2>用畫面與聲音，紀錄人生片段</h2>
+<p>騎乘紀錄、旅行短片與攝影作品，完整版放在 YouTube。</p>
+<a class="btn" href="{{ site.youtube }}" rel="noopener">到 YouTube 頻道</a>
+</div>
+</div>
+</div>
+</section>
+{% endif %}
+
+<section class="section">
+<div class="wrap about">
+<div class="avatar" aria-hidden="true">熊</div>
+<div>
+<h2>關於熊老爹</h2>
+<p>一個熱愛探索生活可能性的上班族。對我來說，日常就是一場旅程：騎著重機追風、走進山林當志工、用鏡頭和剪輯留下片段。</p>
+<p>喜歡科技與 3C，也喜歡把生活拍成故事。熱情，總會帶來冒險。</p>
+<a class="btn btn-line" href="{{ contact_url }}">寫信給熊老爹</a>
+</div>
+</div>
+</section>
+{% endblock %}
