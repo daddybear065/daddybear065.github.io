@@ -15,17 +15,10 @@
 <div class="hero-art">
 <div class="frame">
 {% if latest and latest.cover_url %}<img src="{{ latest.cover_url }}" alt="{{ latest.title }}">
-{% else %}<svg viewBox="0 0 400 300" role="img" aria-label="夜裡延伸到遠方的公路">
-<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E3236"/><stop offset="1" stop-color="#1C1F22"/></linearGradient></defs>
-<rect width="400" height="300" fill="url(#sky)"/>
-<path d="M0 170 L90 120 L150 150 L230 95 L310 140 L400 110 L400 300 L0 300 Z" fill="#24282C"/>
-<path d="M170 300 L196 150 L204 150 L310 300 Z" fill="#3A3F44"/>
-<path d="M198 160 L202 160 L203 172 L197 172 Z M196 190 L204 190 L205 210 L195 210 Z M192 235 L208 235 L210 265 L190 265 Z" fill="#E3A21A"/>
-<circle cx="320" cy="60" r="14" fill="#E3A21A" opacity=".9"/>
-</svg>{% endif %}
+{% else %}<img src="/assets/img/site/riding-cb350.webp" alt="熊老爹與他的 HONDA CB350">{% endif %}
 </div>
 {% if latest %}<a class="hero-card" href="{{ latest.url }}"><small>本週主題・{{ latest.topic.name }}</small><strong>{{ latest.title }}</strong></a>
-{% else %}<div class="hero-card"><small>第一篇週記</small><strong>即將登場，每週一更</strong></div>{% endif %}
+{% else %}<div class="hero-card"><small>第一篇週記・即將登場</small><strong>騎帥不騎快，每週一更</strong></div>{% endif %}
 </div>
 </div>
 </section>
@@ -66,7 +59,7 @@
 
 <section class="section">
 <div class="wrap about">
-<div class="avatar" aria-hidden="true">熊</div>
+<div class="avatar"><img src="/assets/img/site/avatar.webp" alt="熊老爹的插畫大頭照" width="200" height="200"></div>
 <div>
 <h2>關於熊老爹</h2>
 <p>年過半百的上班族，騎著 HONDA CB350、走進山林當志工、拿起相機記錄。學著把日子過慢一點，每週寫下一篇出沒紀錄。</p>
