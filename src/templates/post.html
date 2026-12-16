@@ -1,10 +1,11 @@
 {% extends "base.html" %}
 {% block main %}
 <article class="post">
-<nav class="crumb" aria-label="導覽路徑"><a href="/">首頁</a> ／ <a href="/weekly/">週記</a> ／ {{ p.week_label }}</nav>
+<nav class="crumb" aria-label="導覽路徑"><a href="/">首頁</a> ／ <a href="/weekly/">週記</a> ／ {{ p.no_label }}</nav>
 <div class="meta">
-<span class="badge">{{ p.year }} · {{ p.week_label }}</span>
+<span class="badge">{{ p.no_label }}｜{{ p.year }} · {{ p.week_label }}</span>
 <a class="chip" href="/topics/{{ p.topic.slug }}/" style="background:#fff;border:1px solid #E4DFD4">{{ p.topic.name }}</a>
+{% if p.memory %}<span class="chip memo">回憶抽屜</span>{% endif %}
 <span style="color:#5C6166">{{ p.date_label }}</span>
 </div>
 <h1>{{ p.title }}</h1>
@@ -30,8 +31,8 @@
 </div>
 </article>
 <nav class="pager" aria-label="上下篇">
-{% if prev %}<a href="{{ prev.url }}"><small>← 上一篇・{{ prev.week_label }}</small><strong>{{ prev.title }}</strong></a>{% endif %}
-{% if next %}<a class="next" href="{{ next.url }}"><small>下一篇・{{ next.week_label }} →</small><strong>{{ next.title }}</strong></a>
+{% if prev %}<a href="{{ prev.url }}"><small>← 上一篇・{{ prev.no_label }}</small><strong>{{ prev.title }}</strong></a>{% endif %}
+{% if next %}<a class="next" href="{{ next.url }}"><small>下一篇・{{ next.no_label }} →</small><strong>{{ next.title }}</strong></a>
 {% else %}<a class="next" href="/weekly/"><small>回週記總覽 →</small><strong>全部週記</strong></a>{% endif %}
 </nav>
 {% endblock %}

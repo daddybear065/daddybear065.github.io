@@ -44,6 +44,12 @@
       "name": "影片製作",
       "mark": "剪",
       "line": "用畫面與聲音，紀錄人生片段。"
+    },
+    {
+      "slug": "life",
+      "name": "生活日常",
+      "mark": "家",
+      "line": "日常裡的小儀式與小確幸。"
     }
   ],
   "facebook": "https://www.facebook.com/profile.php?id=61590636600273"

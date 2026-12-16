@@ -168,3 +168,5 @@ img{max-width:100%;display:block}
 .about-photo figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-align:right}
 .follow{margin-top:36px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px}
 .follow p{margin:0 0 16px;font-family:var(--serif);font-size:18px;font-weight:700}
+.chip.memo{background:#1C1F22;color:#F4F1EA}
+@media (min-width:1100px){.topic{max-width:calc((100% - 32px)/3)}}
