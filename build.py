@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""熊老爹の出沒週記 — 靜態網站產生器
+"""熊老爹の生活週記 — 靜態網站產生器
 
 用法：python3 build.py
 讀取 site.json、src/posts/*.md、src/templates/，在儲存庫根目錄產生網站。

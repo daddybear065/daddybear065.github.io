@@ -1,4 +1,4 @@
-/* 熊老爹の出沒週記 — 公路手帖風格 */
+/* 熊老爹の生活週記 — 公路手帖風格 */
 :root{
   --ink:#1C1F22; --ink-2:#2E3236; --paper:#F4F1EA; --card:#FFFFFF;
   --line:#E4DFD4; --muted:#5C6166; --muted-dark:#C9CDD1; --body:#2A2E32;
@@ -166,3 +166,5 @@ img{max-width:100%;display:block}
 .about-photo{margin:0 0 36px}
 .about-photo img{width:100%;border-radius:10px}
 .about-photo figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-align:right}
+.follow{margin-top:36px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px}
+.follow p{margin:0 0 16px;font-family:var(--serif);font-size:18px;font-weight:700}

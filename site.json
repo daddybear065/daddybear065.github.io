@@ -1,5 +1,5 @@
 {
-  "title": "熊老爹の出沒週記",
+  "title": "熊老爹の生活週記",
   "tagline": "每週一篇，記錄熊老爹出沒的地方。",
   "description": "熊老爹的生活週記：騎乘、出遊、電影與山林志工，一位半百上班族的慢活觀察，每週一更。",
   "base_url": "https://daddybear065.github.io",
@@ -7,7 +7,7 @@
   "email": "daddybear065@gmail.com",
   "contact_form": "",
   "youtube": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/alex389314/",
   "topics": [
     {
       "slug": "riding",
@@ -45,5 +45,6 @@
       "mark": "剪",
       "line": "用畫面與聲音，紀錄人生片段。"
     }
-  ]
+  ],
+  "facebook": "https://www.facebook.com/profile.php?id=61590636600273"
 }

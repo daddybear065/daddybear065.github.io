@@ -20,6 +20,14 @@
 </div>
 {% if p.youtube %}<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{{ p.youtube }}" title="{{ p.title }} 影片" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>{% endif %}
 {% if p.tags %}<div class="tags">{% for t in p.tags %}<span>#{{ t }}</span>{% endfor %}</div>{% endif %}
+<div class="follow">
+<p>喜歡這篇週記嗎？每週一篇，歡迎追蹤熊老爹。</p>
+<div class="btns">
+<a class="btn btn-main" href="https://www.facebook.com/sharer/sharer.php?u={{ (site.base_url ~ p.url) | urlencode }}" rel="noopener" target="_blank">分享到 Facebook</a>
+{% if site.facebook %}<a class="btn btn-line" href="{{ site.facebook }}" rel="noopener">追蹤 FB</a>{% endif %}
+{% if site.instagram %}<a class="btn btn-line" href="{{ site.instagram }}" rel="noopener">追蹤 IG</a>{% endif %}
+</div>
+</div>
 </article>
 <nav class="pager" aria-label="上下篇">
 {% if prev %}<a href="{{ prev.url }}"><small>← 上一篇・{{ prev.week_label }}</small><strong>{{ prev.title }}</strong></a>{% endif %}

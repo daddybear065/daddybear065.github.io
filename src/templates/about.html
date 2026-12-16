@@ -21,7 +21,13 @@
 <h2 class="about-sub">這裡寫些什麼</h2>
 <p>每週一篇週記，不設題目：一趟出遊、一部電影、一段騎乘，或某個午後冒出的念頭。寫給自己留念，也寄給同樣在路上的你。</p>
 <p class="about-end">熱情不必喧嘩，一個人安靜地出發，享受生活中不經意出現的冒險。</p>
-<div class="btns"><a class="btn btn-line" href="{{ contact_url }}">寫信給熊老爹</a><a class="btn btn-line" href="/feed.xml">RSS 訂閱</a></div>
+<h2 class="about-sub">追蹤熊老爹</h2>
+<div class="btns">
+{% if site.facebook %}<a class="btn btn-line" href="{{ site.facebook }}" rel="noopener">Facebook</a>{% endif %}
+{% if site.instagram %}<a class="btn btn-line" href="{{ site.instagram }}" rel="noopener">Instagram</a>{% endif %}
+{% if site.youtube %}<a class="btn btn-line" href="{{ site.youtube }}" rel="noopener">YouTube</a>{% endif %}
+<a class="btn btn-line" href="{{ contact_url }}">寫信給熊老爹</a>
+</div>
 </div>
 </div>
 </section>

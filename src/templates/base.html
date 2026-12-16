@@ -39,6 +39,7 @@
 <div class="wrap">
 <span>© {{ year }} {{ site.title }}・每週一更</span>
 <nav aria-label="頁尾連結">
+{% if site.facebook %}<a href="{{ site.facebook }}" rel="noopener">Facebook</a>{% endif %}
 {% if site.youtube %}<a href="{{ site.youtube }}" rel="noopener">YouTube</a>{% endif %}
 {% if site.instagram %}<a href="{{ site.instagram }}" rel="noopener">Instagram</a>{% endif %}
 <a href="/feed.xml">RSS 訂閱</a>
