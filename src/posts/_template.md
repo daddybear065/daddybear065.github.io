@@ -4,6 +4,8 @@
 title: 本週標題
 # 主題：riding 重機圓夢、travel 出遊、movie 電影、volunteer 環境志工、photo 攝影作品、video 影片製作、life 生活日常
 topic: travel
+# 副標題（可留空）
+subtitle:
 summary: 一句導言，會顯示在卡片與分享預覽
 # 發布日（週一）：填了就進排程區；留空就是備用庫
 publish: 2027-01-04

@@ -9,6 +9,7 @@
 <span style="color:#5C6166">{{ p.date_label }}</span>
 </div>
 <h1>{{ p.title }}</h1>
+{% if p.subtitle %}<p class="subtitle">{{ p.subtitle }}</p>{% endif %}
 {% if p.summary %}<p class="intro">{{ p.summary }}</p>{% endif %}
 {% if p.cover_url %}<div class="cover"><img src="{{ p.cover_url }}" alt="{{ p.title }}"></div>{% endif %}
 {% if p.info %}

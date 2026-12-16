@@ -170,3 +170,5 @@ img{max-width:100%;display:block}
 .follow p{margin:0 0 16px;font-family:var(--serif);font-size:18px;font-weight:700}
 .chip.memo{background:#1C1F22;color:#F4F1EA}
 @media (min-width:1100px){.topic{max-width:calc((100% - 32px)/3)}}
+.post .subtitle{margin:-6px 0 18px;font-family:var(--serif);font-size:20px;color:var(--link)}
+.post-body figure,.post-body p:has(img:only-child){margin:0 0 24px}

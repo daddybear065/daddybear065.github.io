@@ -82,6 +82,7 @@ def parse_post(path, topics):
         "order": int(meta.get("order") or 999),
         "title": meta["title"],
         "summary": meta.get("summary", ""),
+        "subtitle": meta.get("subtitle", ""),
         "planned": publish,
         "topic": topics[meta["topic"]],
         "cover_url": (img_dir + cover) if cover and not cover.startswith(("/", "http")) else cover,
