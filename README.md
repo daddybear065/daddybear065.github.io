@@ -34,4 +34,4 @@
 
 ## 自動發布
 
-`.github/workflows/publish.yml`：每週一 07:00（台北時間）自動執行；平常推送更新時也會重新部署。
+`.github/workflows/publish.yml`：每週一 06:20（台北時間）自動執行，08:20 再補跑一次（避免 GitHub 排程漏跑，不會重複發文）；平常推送更新時也會重新部署。

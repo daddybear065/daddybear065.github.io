@@ -238,7 +238,7 @@ def main():
     base = site["base_url"].rstrip("/")
     items = "".join(
         f"<item><title>{html.escape(p['no_label'] + ' ' + p['title'])}</title><link>{base}{p['url']}</link><guid>{base}{p['url']}</guid>"
-        f"<pubDate>{dt.datetime.combine(p['date'], dt.time(7)).strftime('%a, %d %b %Y %H:%M:%S +0800')}</pubDate>"
+        f"<pubDate>{dt.datetime.combine(p['date'], dt.time(6, 20)).strftime('%a, %d %b %Y %H:%M:%S +0800')}</pubDate>"
         f"<category>{html.escape(p['topic']['name'])}</category><description>{html.escape(p['summary'])}</description></item>"
         for p in live[:20])
     write("feed.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{html.escape(site["title"])}</title>'
