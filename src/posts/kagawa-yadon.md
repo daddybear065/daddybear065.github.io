@@ -3,7 +3,7 @@ title: 飛到香川，只為了孩子想見呆呆獸
 subtitle: 慢慢來的呆呆獸，和剛剛好的水蜜桃
 topic: travel
 summary: 2026 年暑假，從東京飛到香川，去見一隻慢吞吞的粉紅色呆呆獸，順便在公園咬下一口日本水蜜桃。
-publish: 2027-01-04
+publish: 2027-01-18
 when: 2026 年暑假
 memory: false
 cover: cover.webp

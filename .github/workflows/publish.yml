@@ -8,6 +8,9 @@ on:
     - cron: "20 22 * * 0"
     # 補跑：每週一 08:20（台北時間）＝ 週一 00:20 UTC；本週已發布就不會重複發文
     - cron: "20 0 * * 1"
+    # 加碼日：2027-02-05（五，除夕）06:20（台北時間）＝ 2/4 22:20 UTC；08:20 補跑。只發布排程文章，不從備用庫補位
+    - cron: "20 22 4 2 *"
+    - cron: "20 0 5 2 *"
   workflow_dispatch:
 
 permissions:
@@ -32,13 +35,12 @@ jobs:
       - name: 安裝套件
         run: pip install markdown jinja2
 
-      - name: 產生網站（排程日才補位）
+      - name: 產生網站（只有每週一的排程才補位）
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
-            python build.py --autofill
-          else
-            python build.py
-          fi
+          case "${{ github.event.schedule }}" in
+            "20 22 * * 0"|"20 0 * * 1") python build.py --autofill ;;
+            *) python build.py ;;
+          esac
 
       - name: 保存發布紀錄
         run: |
