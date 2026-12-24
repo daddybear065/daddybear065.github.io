@@ -7,6 +7,7 @@ publish: 2027-01-18
 when: 2026 年暑假
 memory: false
 cover: cover.webp
+info: 旅程=四國之旅・第 3 天（東京 → 香川）
 info: 地點=香川縣綾川町　ひだまり公園あやがわ（呆呆獸公園）
 info: 交通=高松機場租車前往
 info: 開放=7:00～20:00，免費入園、免費停車
