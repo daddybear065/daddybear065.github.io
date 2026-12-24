@@ -3,7 +3,7 @@ title: 北海道追雪（一）：先在羽田，和哥吉拉一起熬夜
 subtitle: 從松山到網走，一家人追雪的第一天
 topic: travel
 summary: 2026 年 1 月，一家人往北海道追雪。第一關不是雪，是羽田機場又冷又長的一夜，還好有哥吉拉作伴。
-publish: 2027-01-11
+publish: 2027-01-18
 when: 2026 年 1 月
 memory: true
 cover: cover.webp
